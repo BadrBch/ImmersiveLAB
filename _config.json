@@ -1,0 +1,80 @@
+{
+    "event_type": "Immersive Lab Initiative",
+    "institution": "De Vinci Higher Education",
+    "logo": "logo-default.png",
+    "logo-inverse": "logo-inverse.png",
+    "index": "DIVE'25",
+    "title": "De Vinci Immersive Lab",
+    "when": "2025-06-17",
+    "when_long": "June 17, 2025",
+    "contact": "For collaborations and information: <a href='mailto:Ahmed.azough@devinci.fr'>Ahmed.azough@devinci.fr</a>",
+    "facebook": "",
+    "twitter": "https://x.com/poledevinci",
+    "linkedIn": "https://www.linkedin.com/school/pole-leonard-de-vinci/",
+    "youtube": "https://www.youtube.com/@DeVinciImmersiveLab",
+    "menu_events": "EVENTS",
+    "menu_speakers": 0,
+    "menu_committee": 0,
+    "menu_schedule": 0,
+    "menu_home": "HOME",
+    "menu_about": "ABOUT",
+    "menu_education": "EDUCATION",
+    "menu_research": "RESEARCH",
+    "menu_projects": "PROJECTS",
+    "menu_contact": "CONTACTS",
+    "hero_title": "De Vinci Immersive Lab",
+    "home_registration_title": "Registration",
+    "home_registration_text": "Join us!",
+    "home_registration_btn": "ACCESS REGISTRATION DETAILS",
+    "home_association_title": "Virtual Vinci Student Association",
+    "home_association_tagline": "Empowering students to explore, create, and innovate with immersive technologies",
+    "home_association_summary": "Virtual Vinci is a student-driven community dedicated to exploring virtual reality, augmented reality, and mixed reality technologies. We provide a collaborative space where curious minds can learn, experiment, and build cutting-edge XR experiences together.",
+    "home_research_title": "Vision & Immersion Research Group",
+    "home_research_intro": "Our interdisciplinary research group bridges engineering, design, and social sciences to advance the frontiers of computer vision and immersive technologies.",
+    "home_research_contact": "Ahmed.azough@devinci.fr",
+    "home_assoc_pillar_1_title": "INCLUSIVE COMMUNITY",
+    "home_assoc_pillar_1_text": "Open to newcomers and experts alike, fostering peer learning, mentoring, and cross-disciplinary collaboration across all De Vinci schools.",
+    "home_assoc_pillar_2_title": "PROJECT INCUBATION",
+    "home_assoc_pillar_2_text": "Supporting exploratory and applied projects in VR, AR, and MR—from concept to demonstration at the De Vinci Festival.",
+    "home_assoc_pillar_3_title": "FACULTY MENTOR",
+    "home_assoc_pillar_3_text": "Ahmed Azough (ESILV) - Expert in Human-Computer Interaction and XR Technologies",
+    "home_research_pillar_1_title": "IMMERSIVE TECHNOLOGIES",
+    "home_research_pillar_1_text": "Human-Computer Interaction design and ergonomics in XR | Virtual, Augmented, and Mixed Reality experiences | AI-powered metaverse applications | Privacy, security, and ethical considerations | Immersive solutions for healthcare, education, and training",
+    "home_research_pillar_2_title": "COMPUTER VISION",
+    "home_research_pillar_2_text": "Real-time object detection and tracking | Gesture and motion recognition | Deep learning for visual understanding | Thermal imaging and behavior analysis | Privacy-preserving security systems",
+    "home_research_pillar_3_title": "DIGITAL TWINS",
+    "home_research_pillar_3_text": "Lifecycle management and interoperability standards | High-fidelity modeling and real-time simulation | IoT data integration and telemetry systems | Interactive analytics dashboards | Smart city and Industry 4.0 applications",
+    "footer_title": "De Vinci Immersive Lab",
+    "footer_copyright": "Copyright © 2025 De Vinci Higher Education - DVRC Research Center",
+    "images": [
+        [
+            "images/_fond_rue_haute.png",
+            "https://devinci.fr"
+        ],
+        [
+            "images/_fond_pole.png",
+            "https://devinci.fr"
+        ],
+        [
+            "images/_fond_pole_2.png",
+            "https://devinci.fr"
+        ],
+        [
+            "images/_fond_rue_haute_2.png",
+            "https://devinci.fr"
+        ],
+        [
+            "images/_fond_rue_haute_3.png",
+            "https://devinci.fr"
+        ]
+    ],
+    "background_image": "light",
+    "_logo": "logo-default@2x.png",
+    "_logo-inverse": "logo-inverse@2x.png",
+    "_institution": "De Vinci Higher Education",
+    "_facebook": "",
+    "_twitter": "https://x.com/poledevinci",
+    "_linkedIn": "https://www.linkedin.com/school/pole-leonard-de-vinci/",
+    "_youtube": "https://www.youtube.com/@DeVinciImmersiveLab",
+    "menu_sponsors": 0
+}
